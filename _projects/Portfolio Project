@@ -6,6 +6,6 @@ featured: true   # change to true to always show this project on your home page
 image: /assets/images/truss.jpg
 imagealt: Warren Truss Bridge
 ---
-,h2.Design Justification, Calculations, & Sketchs</h2>
+<h2>Design Justification, Calculations, & Sketchs</h2>
 <iframe src ="{{ '/assets/work.pdf' | relative_url }}" style="display: block; width: 100%; height: 750px; border: none; border-radius 6px; margin-bottom: 10px;"></iframe>
-<iframe src ="{{ '/assets/citations.pdf' | relative_url }}" style="display: block; width: 100%; height: 250px; border: none; border-radius 6px; margin-bottom: 10px;"></iframe>
+<iframe src ="{{ '/assets/citations.pdf' | relative_url }}" style="display: block; width: 100%; height: 750px; border: none; border-radius 6px; margin-bottom: 10px;"></iframe>
