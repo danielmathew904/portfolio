@@ -8,6 +8,9 @@ imagealt: Warren Truss Bridge
 ---
 
 <iframe src ="{{ '/assets/work.pdf' | relative_url }}" width - "100%" height = "600px" style = "border: none;"></iframe>
+<br>
 [Download Full PDF]({{ '/assets/work.pdf' | relative_url }})
+<br>
 <iframe src ="{{ '/assets/citations.pdf' | relative_url }}" width - "100%" height = "600px" style = "border: none;"></iframe>
+<br>
 [Download Full PDF]({{ '/assets/citations.pdf' | relative_url }})
