@@ -5,4 +5,9 @@ description: Truss Bridge Design Project
 featured: true   # change to true to always show this project on your home page
 image: /assets/images/truss.jpg
 imagealt: Warren Truss Bridge
+
+<iframe src ="/assets/work.pdf" width - "100%" height = "600px" style = "border: none;"><iframe>
+[Download Full PDF]({ "/assets/work.pdf"})
+<iframe src ="/assets/citations.pdf" width - "100%" height = "600px" style = "border: none;"><iframe>
+[Download Full PDF]({ "/assets/citations.pdf"})
 ---
