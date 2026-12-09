@@ -7,7 +7,7 @@ image: /assets/images/truss.jpg
 imagealt: Warren Truss Bridge
 ---
 
-<iframe src ="/assets/work.pdf" width - "100%" height = "600px" style = "border: none;"></iframe>
-[Download Full PDF]("/assets/work.pdf")
-<iframe src ="/assets/citations.pdf" width - "100%" height = "600px" style = "border: none;"></iframe>
-[Download Full PDF]("/assets/citations.pdf")
+<iframe src ="{{ '/assets/work.pdf' | relative_url }}" width - "100%" height = "600px" style = "border: none;"></iframe>
+[Download Full PDF]({{ '/assets/work.pdf' | relative_url }})
+<iframe src ="{{ '/assets/citations.pdf' | relative_url }}" width - "100%" height = "600px" style = "border: none;"></iframe>
+[Download Full PDF]({{ '/assets/citations.pdf' | relative_url }})
